@@ -3,12 +3,13 @@ Welcome to the Mybooks-React-Redux wiki!
 User Stories
 As a normal user, I want to be able to quickly find books to read.
 
-Do we want to have a search bar at the top?
+We want to have a search bar at the top?
+
 As a typical user, I want to find new books in a specific genre.
 
 As a typical user, I want to categorize my books on my bookshelf.
 
-As a typical user, I want to be able to see all reviews on a book I am interested in.
+As a typical user, I want to be able to enter and see all reviews on a book I am interested in.
 
 I want to write and see reviews on the same book page.
 
@@ -69,7 +70,7 @@ ratings
 
 
 
-Table
+
 Table Model
 
 Pages & Routes
@@ -79,10 +80,11 @@ user dropdown menu
 name logo redirect to main page (your bookshelf)
 Landing Page
 sign in form generated with 'get', submit with 'post' email and password
-registration form generated with 'get', submit with 'post' firstName, lastName, email, password, confirmPassword
+registration form generated with 'get', submit with 'post' username, email, password, confirmPassword
 Utilize Bcrypt for user authentication & authorization (storing password hash to database).
 intermediate registration page
 button form generated with 'get', submitted with 'post' with list of selected options
+
 Home Page
 bookshelf list with links that represent shelves
 shelf with pages that can be clicked to go through, stretch will be to change to carousel with dropdown
@@ -91,16 +93,19 @@ book notes a text field with ability to add more
 book info table use API to fetch
 get request for all books on shelf?
 pages to load a limited number of books
+
 Profile page
 get request from user table
 post request for editing profile
 redirect to intermediate genre selection form
+
 Book Page
 get fetch for book info (genre title author reviews pages)
 personal Review (might have to do separate since can't alter API)
 post a review option
 post option to add to bookshelf
 get request on user table that includes shelf
+
 Search Page
 post results from search rendered link list
 limit to 10, possible stretch to make it more dynamic.
